@@ -16,6 +16,9 @@
   -->
 <!-- These resources are around just to allow their values to be customized -->
 <resources>
+    <!-- Charging info current divider, if needed -->
+    <integer name="config_currentInfoDivider" translatable="false">1</integer>
+
     <!-- Keep the dim layer enabled as the Exynos HWC fingerprint mask marker. -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
 
