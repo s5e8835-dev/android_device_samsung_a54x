@@ -424,6 +424,5 @@ PRODUCT_PACKAGES += \
     A54xApertureOverlay \
     A54xCarrierConfigOverlay \
     A54xLauncher3Overlay \
-    A54xDialerOverlay \
     A54xSettingsOverlay \
     A54xTelephonyOverlay

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether to enable framework dimming for UDFPS -->
+    <bool name="config_udfpsFrameworkDimming">true</bool>
+
+    <!-- Brightness-to-alpha lookup table (LUT) for UDFPS framework dimming.
+         Each entry is in the format <brightness>,<alpha> where:
+           - brightness = panel backlight level
+           - alpha = dim layer transparency applied at that brightness
+         Rules:
+           • The entries should be strictly ascending by brightness.
+           • First entry = <minBrightness,maxAlpha>.
+           • Last entry  = <maxBrightness,minAlpha>.
+    -->
+    <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
+        <item>0,236</item>
+        <item>2,233</item>
+        <item>4,229</item>
+        <item>6,224</item>
+        <item>8,220</item>
+        <item>10,218</item>
+        <item>13,213</item>
+        <item>16,207</item>
+        <item>20,202</item>
+        <item>26,193</item>
+        <item>32,186</item>
+        <item>40,177</item>
+        <item>50,166</item>
+        <item>64,152</item>
+        <item>80,139</item>
+        <item>100,123</item>
+        <item>128,102</item>
+        <item>160,80</item>
+        <item>192,61</item>
+        <item>224,42</item>
+        <item>255,26</item>
+        <item>280,16</item>
+        <item>300,8</item>
+        <item>322,1</item>
+        <item>510,1</item>
+    </string-array>
+
+    <!-- Doze: does the long press sensor need a proximity check? -->
+    <bool name="doze_long_press_proximity_check">true</bool>
+</resources>
