@@ -105,3 +105,6 @@ mmd.zram.comp_algorithm=lz4
 ro.vendor.fingerprint.type=udfps_optical
 ro.vendor.fingerprint.force_calibrate=1
 ro.vendor.fingerprint.request_touch_event=true
+
+## Fingerprint
+ro.vendor.fingerprint.sensor_location=540|2082|118
