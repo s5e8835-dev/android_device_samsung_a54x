@@ -1,6 +1,39 @@
 {
     "Nodes": [
         {
+            "Name": "MIFMinFreq",
+            "Path": "/sys/devices/platform/17000010.devfreq_mif/devfreq/17000010.devfreq_mif/scaling_devfreq_min",
+            "Values": [
+                "1014000"
+            ],
+            "ResetOnInit": true
+        },
+        {
+            "Name": "EMSTuneMode",
+            "Path": "/sys/kernel/ems/emstune/req_mode",
+            "Values": [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "DefaultIndex": 1,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "EMSTuneLevel",
+            "Path": "/sys/kernel/ems/emstune/req_level",
+            "Values": [
+                "0",
+                "1",
+                "2"
+            ],
+            "DefaultIndex": 0,
+            "ResetOnInit": true
+        },
+        {
             "Name": "CPULittleClusterMinFreq",
             "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq",
             "Values": [
@@ -37,29 +70,11 @@
             "ResetOnInit": true
         },
         {
-            "Name": "MIFMinFreq",
-            "Path": "/sys/devices/platform/17000010.devfreq_mif/devfreq/17000010.devfreq_mif/scaling_devfreq_min",
-            "Values": [
-                "1352000",
-                "1014000"
-            ],
-            "ResetOnInit": true
-        },
-        {
             "Name": "CStateControl",
             "Path": "/sys/devices/platform/exynos-ufcc/ucc/cstate_control",
             "Values": [
                 "1",
                 "0"
-            ],
-            "ResetOnInit": true
-        },
-        {
-            "Name": "EMSTuneMode",
-            "Path": "/sys/kernel/ems/emstune/req_mode",
-            "Values": [
-                "0",
-                "1"
             ],
             "ResetOnInit": true
         },
@@ -132,21 +147,9 @@
         },
         {
             "PowerHint": "INTERACTION",
-            "Node": "MIFMinFreq",
-            "Duration": 0,
-            "Value": "1352000"
-        },
-        {
-            "PowerHint": "INTERACTION",
             "Node": "GPUMinFreq",
             "Duration": 0,
             "Value": "650000"
-        },
-        {
-            "PowerHint": "INTERACTION",
-            "Node": "EMSTuneMode",
-            "Duration": 0,
-            "Value": "0"
         },
         {
             "PowerHint": "LAUNCH",
@@ -159,12 +162,6 @@
             "Node": "CPUBigClusterMinFreq",
             "Duration": 2500,
             "Value": "2400000"
-        },
-        {
-            "PowerHint": "LAUNCH",
-            "Node": "MIFMinFreq",
-            "Duration": 2500,
-            "Value": "1352000"
         },
         {
             "PowerHint": "LAUNCH",
@@ -191,12 +188,6 @@
             "Value": "0x0000002c"
         },
         {
-            "PowerHint": "LAUNCH",
-            "Node": "EMSTuneMode",
-            "Duration": 2500,
-            "Value": "0"
-        },
-        {
             "PowerHint": "CAMERA_LAUNCH",
             "Node": "CPULittleClusterMinFreq",
             "Duration": 1000,
@@ -215,12 +206,6 @@
             "Value": "0x0000002c"
         },
         {
-            "PowerHint": "CAMERA_LAUNCH",
-            "Node": "EMSTuneMode",
-            "Duration": 1000,
-            "Value": "0"
-        },
-        {
             "PowerHint": "CAMERA_SHOT",
             "Node": "CPULittleClusterMinFreq",
             "Duration": 1000,
@@ -237,12 +222,6 @@
             "Node": "PMQoSCpuDmaLatency",
             "Duration": 1000,
             "Value": "0x0000002c"
-        },
-        {
-            "PowerHint": "CAMERA_SHOT",
-            "Node": "EMSTuneMode",
-            "Duration": 1000,
-            "Value": "0"
         },
         {
             "PowerHint": "AUDIO_LAUNCH",
@@ -293,12 +272,6 @@
             "Value": "650000"
         },
         {
-            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
-            "Node": "EMSTuneMode",
-            "Duration": 200,
-            "Value": "0"
-        },
-        {
             "PowerHint": "GAME",
             "Type": "MaskHint",
             "Value": "INTERACTION"
@@ -315,16 +288,76 @@
             "Value": "552000"
         },
         {
+            "PowerHint": "EXPENSIVE_RENDERING",
+            "Node": "GPUMinFreq",
+            "Duration": 0,
+            "Value": "650000"
+        },
+        {
+            "PowerHint": "GAME_LOADING",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "3"
+        },
+        {
             "PowerHint": "GAME",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "3"
+        },
+        {
+            "PowerHint": "LOW_POWER",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "1"
+        },
+        {
+            "PowerHint": "INTERACTION",
             "Node": "EMSTuneMode",
             "Duration": 0,
             "Value": "0"
         },
         {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "GPUMinFreq",
+            "PowerHint": "INTERACTION",
+            "Node": "EMSTuneLevel",
             "Duration": 0,
-            "Value": "650000"
+            "Value": "1"
+        },
+        {
+            "PowerHint": "LAUNCH",
+            "Node": "EMSTuneLevel",
+            "Duration": 3000,
+            "Value": "2"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "EMSTuneLevel",
+            "Duration": 1000,
+            "Value": "2"
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_SECURE",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "5"
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_HIGH",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "5"
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_MID",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "5"
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_LOW",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "5"
         }
     ]
 }
