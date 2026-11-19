@@ -14,4 +14,5 @@
      limitations under the License.
 -->
 <resources>
+    <dimen name="max_depth_blur_radius_enhanced">15dp</dimen>
 </resources>
