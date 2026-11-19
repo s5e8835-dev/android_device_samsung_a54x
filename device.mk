@@ -340,6 +340,10 @@ $(call inherit-product, hardware/lineage/generic-ims/ims.mk)
 PRODUCT_PACKAGES += \
     CarrierSettingsConfigOverlay
 
+# EUICC
+PRODUCT_PACKAGES += \
+    SamsungEsimSwitcher
+
 #OpenEUICC
 ifneq ($(wildcard $(LOCAL_PATH)/openeuicc),)
 PRODUCT_PACKAGES += \
