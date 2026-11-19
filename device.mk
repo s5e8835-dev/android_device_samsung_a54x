@@ -427,3 +427,6 @@ PRODUCT_PACKAGES += \
     A54xLauncher3Overlay \
     A54xSettingsOverlay \
     A54xTelephonyOverlay
+
+# Face unlock
+TARGET_FACE_UNLOCK_SUPPORTED := true
