@@ -55,6 +55,7 @@ ro.audio.spatializer_enabled=true
 debug.sf.auto_latch_unsignaled=1
 debug.sf.enable_transaction_tracing=false
 debug.sf.latch_unsignaled=1
+debug.sf.treat_170m_as_sRGB=1
 debug.sf.disable_backpressure=1
 debug.sf.enable_gl_backpressure=0
 debug.sf.predict_hwc_composition_strategy=0
