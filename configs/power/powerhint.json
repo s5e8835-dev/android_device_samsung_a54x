@@ -55,6 +55,15 @@
             "ResetOnInit": true
         },
         {
+            "Name": "EMSTuneMode",
+            "Path": "/sys/kernel/ems/emstune/req_mode",
+            "Values": [
+                "0",
+                "1"
+            ],
+            "ResetOnInit": true
+        },
+        {
             "Name": "TABoost",
             "Path": "/dev/cpuctl/top-app/cpu.uclamp.min",
             "Values": [
@@ -134,6 +143,12 @@
             "Value": "650000"
         },
         {
+            "PowerHint": "INTERACTION",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "0"
+        },
+        {
             "PowerHint": "LAUNCH",
             "Node": "CPULittleClusterMinFreq",
             "Duration": 2500,
@@ -176,6 +191,12 @@
             "Value": "0x0000002c"
         },
         {
+            "PowerHint": "LAUNCH",
+            "Node": "EMSTuneMode",
+            "Duration": 2500,
+            "Value": "0"
+        },
+        {
             "PowerHint": "CAMERA_LAUNCH",
             "Node": "CPULittleClusterMinFreq",
             "Duration": 1000,
@@ -194,6 +215,12 @@
             "Value": "0x0000002c"
         },
         {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "EMSTuneMode",
+            "Duration": 1000,
+            "Value": "0"
+        },
+        {
             "PowerHint": "CAMERA_SHOT",
             "Node": "CPULittleClusterMinFreq",
             "Duration": 1000,
@@ -210,6 +237,12 @@
             "Node": "PMQoSCpuDmaLatency",
             "Duration": 1000,
             "Value": "0x0000002c"
+        },
+        {
+            "PowerHint": "CAMERA_SHOT",
+            "Node": "EMSTuneMode",
+            "Duration": 1000,
+            "Value": "0"
         },
         {
             "PowerHint": "AUDIO_LAUNCH",
@@ -260,6 +293,12 @@
             "Value": "650000"
         },
         {
+            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+            "Node": "EMSTuneMode",
+            "Duration": 200,
+            "Value": "0"
+        },
+        {
             "PowerHint": "GAME",
             "Type": "MaskHint",
             "Value": "INTERACTION"
@@ -274,6 +313,12 @@
             "Node": "GPUMinFreq",
             "Duration": 0,
             "Value": "552000"
+        },
+        {
+            "PowerHint": "GAME",
+            "Node": "EMSTuneMode",
+            "Duration": 0,
+            "Value": "0"
         },
         {
             "PowerHint": "EXPENSIVE_RENDERING",
