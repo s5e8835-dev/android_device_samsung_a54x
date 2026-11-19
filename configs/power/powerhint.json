@@ -16,12 +16,12 @@
             "Name": "GPUMinFreq",
             "Path": "/sys/kernel/gpu/gpu_min_clock",
             "Values": [
-                "806000",
-                "702000",
-                "611000",
-                "507000",
-                "403000",
-                "312000"
+                "845000",
+                "754000",
+                "650000",
+                "552000",
+                "455000",
+                "0"
             ],
             "ResetOnInit": true
         },
@@ -114,7 +114,7 @@
             "PowerHint": "INTERACTION",
             "Node": "GPUMinFreq",
             "Duration": 0,
-            "Value": "611000"
+            "Value": "650000"
         },
         {
             "PowerHint": "INTERACTION",
@@ -138,7 +138,7 @@
             "PowerHint": "LAUNCH",
             "Node": "GPUMinFreq",
             "Duration": 2500,
-            "Value": "611000"
+            "Value": "650000"
         },
         {
             "PowerHint": "LAUNCH",
@@ -216,7 +216,7 @@
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "GPUMinFreq",
             "Duration": 0,
-            "Value": "806000"
+            "Value": "845000"
         }
     ]
 }
