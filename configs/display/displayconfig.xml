@@ -98,6 +98,33 @@
         <darkeningLightDebounceMillis>6000</darkeningLightDebounceMillis>
         <brighteningLightDebounceIdleMillis>2000</brighteningLightDebounceIdleMillis>
         <darkeningLightDebounceIdleMillis>6000</darkeningLightDebounceIdleMillis>
+        <!-- Dedicated AOD/doze auto-brightness curve (2 to ~150 nits) so AOD
+             stays dim indoors, readable in sunlight, and never triggers HBM. -->
+        <luxToBrightnessMapping>
+            <mode>doze</mode>
+            <map>
+                <point>
+                    <first>0</first>
+                    <second>0.0</second>
+                </point>
+                <point>
+                    <first>10</first>
+                    <second>0.025</second>
+                </point>
+                <point>
+                    <first>100</first>
+                    <second>0.06</second>
+                </point>
+                <point>
+                    <first>1000</first>
+                    <second>0.1431</second>
+                </point>
+                <point>
+                    <first>5000</first>
+                    <second>0.19</second>
+                </point>
+            </map>
+        </luxToBrightnessMapping>
     </autoBrightness>
 
     <hdrBrightnessConfig>
