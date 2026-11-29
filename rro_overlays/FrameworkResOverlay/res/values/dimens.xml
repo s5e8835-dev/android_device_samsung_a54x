@@ -20,6 +20,9 @@
 <!-- These resources are around just to allow their values to be customized
      for different hardware and product builds.  Do not translate. -->
 <resources>
+    <!-- Leave room below the centered camera cutout for the collapsed Dynamic Island. -->
+    <dimen name="status_bar_height_default">38dp</dimen>
+
     <!-- Radius of the software rounded corners at the top of the display in its natural
         orientation. If zero, the value of rounded_corner_radius is used. -->
     <dimen name="rounded_corner_radius_top">40dp</dimen>
